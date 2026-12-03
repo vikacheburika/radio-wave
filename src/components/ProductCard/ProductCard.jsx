@@ -1,0 +1,19 @@
+
+
+function ProductCard({product, onAdd, onDelete, onBuy}) {
+  return (
+    <>
+      <div className="card">
+        <img src={product.image} alt="product_promo" />
+        <p>{product.name}</p>
+        <h4>{product.price}</h4>
+        <p>Liko: {product.quantity}</p>
+        <button className="buy" onClick={()=>onBuy()}>Pirkti</button>
+        <button className="add" onClick={()=>onAdd()}>Papildyti</button>
+        <button className="delete"onClick={()=>onDelete(product.id)}>Pašalinti</button>
+      </div>
+    </>
+  );
+}
+
+export default ProductCard;

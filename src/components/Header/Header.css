@@ -1,0 +1,11 @@
+.header-main {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+nav a {
+    padding: 25px;
+}
+nav {
+    padding-top: 30px;
+}
