@@ -9,7 +9,7 @@ function ProductCard({product, onAdd, onDelete, onBuy}) {
         <h4>{product.price}</h4>
         <p>Liko: {product.quantity}</p>
         <button className="buy" onClick={()=>onBuy()}>Pirkti</button>
-        <button className="add" onClick={()=>onAdd()}>Papildyti</button>
+        <button className="add" onClick={()=>onAdd(product.id)}>Papildyti</button>
         <button className="delete"onClick={()=>onDelete(product.id)}>Pašalinti</button>
       </div>
     </>
