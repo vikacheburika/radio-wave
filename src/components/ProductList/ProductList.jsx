@@ -12,7 +12,15 @@ function ProductList() {
   }
 
   function addQuantity(id) {
-    setProducts
+    setProducts((prevProduct) =>
+      prevProduct.map((product)=> {if (product.id == id) product.quantity++})
+    )
+  }
+
+  function reduceQuantity(id) {
+    setProducts((prevProduct) => 
+      prevProduct.map((product)=> {if (product.id == id && product.quantity) product.quantity--})
+    )
   }
 
   return <>
@@ -23,7 +31,7 @@ function ProductList() {
                 product={item}
                 onDelete={deleteProduct}
                 onAdd={addQuantity}
-                onBuy={}
+                onBuy={reduceQuantity}
                 />
             ))}
 
