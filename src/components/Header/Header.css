@@ -9,3 +9,9 @@ nav a {
 nav {
     padding-top: 30px;
 }
+.hero {
+    background-image: url("../../assets/images/header.jpg");
+    background-size:cover;
+    background-repeat: no-repeat;
+    height: 500px;
+}

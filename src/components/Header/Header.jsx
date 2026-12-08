@@ -5,7 +5,7 @@ function Header() {
     <>
       <div className="header-main">
         <div className="header-left">
-          <img src="" alt="" />
+          <img src="null" alt="" />
           <h2>GAMESHOP</h2>
         </div>
         <nav>
