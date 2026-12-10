@@ -31,7 +31,7 @@ const data= [
     id: 5,
     name: "Cyberpunk 2077",
     price: 40,
-    quantity: 3,
+    quantity: 0,
     image: "src/assets/images/cyberpunk2077.jpg"
   }
 ];

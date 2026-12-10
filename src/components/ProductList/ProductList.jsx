@@ -30,12 +30,13 @@ function ProductList() {
   }
 
   return <>
-  <h2>Žaidimų katalogas</h2>
+  <div className="card-list">
+<h2>Žaidimų katalogas</h2>
   <p>Prekių kataloge: {products.length} Turimų prekių: {stock}</p>
   <div className="cards">
     
             
-            {products.map((item)=> (
+            {products.length?(products.map((item)=> (
                 <ProductCard
                 key={item.id}
                 product={item}
@@ -43,9 +44,11 @@ function ProductList() {
                 onAdd={addQuantity}
                 onBuy={reduceQuantity}
                 />
-            ))}
-
+            ))):"Katalogas tuščias"
+          }
         </div>
+  </div>
+  
   </>;
 }
 

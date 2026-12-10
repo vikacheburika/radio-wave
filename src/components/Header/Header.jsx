@@ -5,7 +5,7 @@ function Header() {
     <>
       <div className="header-main">
         <div className="header-left">
-          <img src="null" alt="" />
+          <img src="src/assets/images/logo.png" alt="logo" />
           <h2>GAMESHOP</h2>
         </div>
         <nav>
@@ -14,7 +14,7 @@ function Header() {
         </nav>
       </div>
       <div className="hero">
-        <h3 className="special"></h3>
+        <h3 className="special">GAME ON</h3>
         <h1>Kitas tavo nuotykis</h1>
         <h3>Atrask. Žaisk. Kartok.</h3>
       </div>

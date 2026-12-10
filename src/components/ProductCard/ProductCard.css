@@ -1,5 +1,6 @@
-img {
+.game_img {
     height: 400px;
+    width: 300px;
 }
 
 .buttons {
@@ -9,6 +10,18 @@ img {
 
 .card {
     background-color: #2B0754;
+}
+.card-inactive {
+    background-color: #511038;
+}
+
+.card-inactive, .card {
+    margin: 10px;
+}
+
+.liko {
+    color: greenyellow;
+    
 }
 
 button.buy {
@@ -21,14 +34,24 @@ button {
     cursor: pointer;
     font-weight: bold;
     border: none;
-  text-decoration: none;
+    text-decoration: none;
+    margin: 2px;
 }
 button.add {
     border-color: white;
+    border: white solid 1px;
     background-color: #2B0754;
     color: white;
 }
 button.delete {
     background-color: #2B0754;
     color: #FF2DAA;
+}
+.buy-inactive {
+    background-color: grey;
+    color: lightgrey;
+}
+
+.card-all {
+    padding: 10px;
 }
